@@ -22,12 +22,23 @@ Este proyecto surge de la necesidad de transformar datos transaccionales en insi
 ## Visualización del Dashboard
 *(Nota: El entorno de BigQuery se encuentra actualmente offline por mantenimiento de costos, se adjuntan capturas del diseño final).*
 
-![Dashboard de Ventas] <img width="400" height="237" alt="image" src="https://github.com/user-attachments/assets/013eee9a-9825-4a67-93a5-085119eace45" />
-![Análisis de Rentabilidad] <img width="659" height="168" alt="image" src="https://github.com/user-attachments/assets/f803c7e6-3407-4a65-a4f2-7441a0f76733" />
-![Ranking de Marcas] <img width="397" height="242" alt="image" src="https://github.com/user-attachments/assets/6890a441-dc0b-427d-8ded-2fe49e86e228" />
-![Ranking por utilidad] <img width="396" height="234" alt="image" src="https://github.com/user-attachments/assets/5d6a31cf-f089-4428-b531-00ee10c15f20" />
-![Dashboard visual completa] <img width="659" height="493" alt="image" src="https://github.com/user-attachments/assets/63727444-159a-40cc-bca1-94ff5a84b673" />
-![Mapa de calor ventas por región] <img width="525" height="363" alt="image" src="https://github.com/user-attachments/assets/5aaa6eca-fc45-4b3d-b626-0487625b0bee" />
+![Dashboard de Ventas] 
+<img width="400" height="237" alt="image" src="https://github.com/user-attachments/assets/013eee9a-9825-4a67-93a5-085119eace45" />
+
+![Análisis de Rentabilidad] 
+<img width="659" height="168" alt="image" src="https://github.com/user-attachments/assets/f803c7e6-3407-4a65-a4f2-7441a0f76733" />
+
+![Ranking de Marcas] 
+<img width="397" height="242" alt="image" src="https://github.com/user-attachments/assets/6890a441-dc0b-427d-8ded-2fe49e86e228" />
+
+![Ranking por utilidad] 
+<img width="396" height="234" alt="image" src="https://github.com/user-attachments/assets/5d6a31cf-f089-4428-b531-00ee10c15f20" />
+
+![Dashboard visual completa] 
+<img width="659" height="493" alt="image" src="https://github.com/user-attachments/assets/63727444-159a-40cc-bca1-94ff5a84b673" />
+
+![Mapa de calor ventas por región] 
+<img width="525" height="363" alt="image" src="https://github.com/user-attachments/assets/5aaa6eca-fc45-4b3d-b626-0487625b0bee" />
 
 
 ## Hallazgos y Conclusiones
